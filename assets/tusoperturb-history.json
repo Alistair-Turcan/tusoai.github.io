@@ -1,0 +1,659 @@
+{
+  "source": {
+    "pdf_filename": "tusoai-paper.pdf",
+    "pdf_sha256": "30ffde11f116a60944cdc06ac9537e54ceefa7a0e5067c428bd22540547528a9",
+    "physical_pdf_page": 105,
+    "figure": "Supplementary Figure 43",
+    "curve_panel": "a",
+    "source_attempt_panel": "b",
+    "extraction": "Original PDF vector paths calibrated against tick-mark positions"
+  },
+  "axis": {
+    "x_label": "Iterations",
+    "x_range": [
+      0,
+      500
+    ],
+    "y_label": "Validation metric",
+    "caption_description": "Development benchmark score",
+    "printed_y_ticks": [
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "calibration_pdf_points": {
+      "x0": 96.33732604980469,
+      "x500": 297.7733154296875,
+      "y075": 464.3546142578125,
+      "y095": 296.4913024902344
+    }
+  },
+  "limitations": [
+    "These are approximate chart-derived coordinates, not original per-iteration experiment records.",
+    "The blue curve contains fractional plotted iteration positions; preserve these or round only for display.",
+    "The source caption labels the y-axis development benchmark score and does not specify its normalization formula.",
+    "Both published paths are monotone nondecreasing. No unreported candidate outcomes have been generated.",
+    "Source-attempt percentages are overlapping aggregate categories; they do not establish trial chronology.",
+    "No exact iteration-to-source or iteration-to-model attribution can be obtained from this figure."
+  ],
+  "series": {
+    "Biomni-Tuso": {
+      "color": "#004488",
+      "vertices": [
+        {
+          "iteration": 0.0,
+          "validation_metric": 0.79668214
+        },
+        {
+          "iteration": 2.512554,
+          "validation_metric": 0.79668214
+        },
+        {
+          "iteration": 2.512554,
+          "validation_metric": 0.82441623
+        },
+        {
+          "iteration": 5.025127,
+          "validation_metric": 0.82441623
+        },
+        {
+          "iteration": 5.025127,
+          "validation_metric": 0.84023186
+        },
+        {
+          "iteration": 7.537699,
+          "validation_metric": 0.84023186
+        },
+        {
+          "iteration": 7.537699,
+          "validation_metric": 0.84962122
+        },
+        {
+          "iteration": 10.050253,
+          "validation_metric": 0.84962122
+        },
+        {
+          "iteration": 10.050253,
+          "validation_metric": 0.85068791
+        },
+        {
+          "iteration": 20.100507,
+          "validation_metric": 0.85068791
+        },
+        {
+          "iteration": 20.100507,
+          "validation_metric": 0.87384693
+        },
+        {
+          "iteration": 52.763821,
+          "validation_metric": 0.87384693
+        },
+        {
+          "iteration": 52.763821,
+          "validation_metric": 0.9153839
+        },
+        {
+          "iteration": 70.351773,
+          "validation_metric": 0.9153839
+        },
+        {
+          "iteration": 70.351773,
+          "validation_metric": 0.92005722
+        },
+        {
+          "iteration": 80.402027,
+          "validation_metric": 0.92005722
+        },
+        {
+          "iteration": 80.402027,
+          "validation_metric": 0.92407697
+        },
+        {
+          "iteration": 113.065341,
+          "validation_metric": 0.92407697
+        },
+        {
+          "iteration": 113.065341,
+          "validation_metric": 0.92461702
+        },
+        {
+          "iteration": 125.628148,
+          "validation_metric": 0.92461702
+        },
+        {
+          "iteration": 125.628148,
+          "validation_metric": 0.92708653
+        },
+        {
+          "iteration": 128.140702,
+          "validation_metric": 0.92708653
+        },
+        {
+          "iteration": 128.140702,
+          "validation_metric": 0.93523524
+        },
+        {
+          "iteration": 188.442222,
+          "validation_metric": 0.93523524
+        },
+        {
+          "iteration": 188.442222,
+          "validation_metric": 0.93616923
+        },
+        {
+          "iteration": 193.46733,
+          "validation_metric": 0.93616923
+        },
+        {
+          "iteration": 193.46733,
+          "validation_metric": 0.93772242
+        },
+        {
+          "iteration": 354.271383,
+          "validation_metric": 0.93772242
+        },
+        {
+          "iteration": 354.271383,
+          "validation_metric": 0.93989435
+        },
+        {
+          "iteration": 376.884444,
+          "validation_metric": 0.93989435
+        },
+        {
+          "iteration": 376.884444,
+          "validation_metric": 0.94761169
+        },
+        {
+          "iteration": 379.396998,
+          "validation_metric": 0.94761169
+        },
+        {
+          "iteration": 379.396998,
+          "validation_metric": 0.95629119
+        },
+        {
+          "iteration": 439.69848,
+          "validation_metric": 0.95629119
+        },
+        {
+          "iteration": 439.69848,
+          "validation_metric": 0.96602761
+        },
+        {
+          "iteration": 500.0,
+          "validation_metric": 0.96602805
+        }
+      ],
+      "plateaus": [
+        {
+          "start_iteration": 0.0,
+          "end_iteration": 2.512554,
+          "start_validation_metric": 0.79668214,
+          "end_validation_metric": 0.79668214
+        },
+        {
+          "start_iteration": 2.512554,
+          "end_iteration": 5.025127,
+          "start_validation_metric": 0.82441623,
+          "end_validation_metric": 0.82441623
+        },
+        {
+          "start_iteration": 5.025127,
+          "end_iteration": 7.537699,
+          "start_validation_metric": 0.84023186,
+          "end_validation_metric": 0.84023186
+        },
+        {
+          "start_iteration": 7.537699,
+          "end_iteration": 10.050253,
+          "start_validation_metric": 0.84962122,
+          "end_validation_metric": 0.84962122
+        },
+        {
+          "start_iteration": 10.050253,
+          "end_iteration": 20.100507,
+          "start_validation_metric": 0.85068791,
+          "end_validation_metric": 0.85068791
+        },
+        {
+          "start_iteration": 20.100507,
+          "end_iteration": 52.763821,
+          "start_validation_metric": 0.87384693,
+          "end_validation_metric": 0.87384693
+        },
+        {
+          "start_iteration": 52.763821,
+          "end_iteration": 70.351773,
+          "start_validation_metric": 0.9153839,
+          "end_validation_metric": 0.9153839
+        },
+        {
+          "start_iteration": 70.351773,
+          "end_iteration": 80.402027,
+          "start_validation_metric": 0.92005722,
+          "end_validation_metric": 0.92005722
+        },
+        {
+          "start_iteration": 80.402027,
+          "end_iteration": 113.065341,
+          "start_validation_metric": 0.92407697,
+          "end_validation_metric": 0.92407697
+        },
+        {
+          "start_iteration": 113.065341,
+          "end_iteration": 125.628148,
+          "start_validation_metric": 0.92461702,
+          "end_validation_metric": 0.92461702
+        },
+        {
+          "start_iteration": 125.628148,
+          "end_iteration": 128.140702,
+          "start_validation_metric": 0.92708653,
+          "end_validation_metric": 0.92708653
+        },
+        {
+          "start_iteration": 128.140702,
+          "end_iteration": 188.442222,
+          "start_validation_metric": 0.93523524,
+          "end_validation_metric": 0.93523524
+        },
+        {
+          "start_iteration": 188.442222,
+          "end_iteration": 193.46733,
+          "start_validation_metric": 0.93616923,
+          "end_validation_metric": 0.93616923
+        },
+        {
+          "start_iteration": 193.46733,
+          "end_iteration": 354.271383,
+          "start_validation_metric": 0.93772242,
+          "end_validation_metric": 0.93772242
+        },
+        {
+          "start_iteration": 354.271383,
+          "end_iteration": 376.884444,
+          "start_validation_metric": 0.93989435,
+          "end_validation_metric": 0.93989435
+        },
+        {
+          "start_iteration": 376.884444,
+          "end_iteration": 379.396998,
+          "start_validation_metric": 0.94761169,
+          "end_validation_metric": 0.94761169
+        },
+        {
+          "start_iteration": 379.396998,
+          "end_iteration": 439.69848,
+          "start_validation_metric": 0.95629119,
+          "end_validation_metric": 0.95629119
+        },
+        {
+          "start_iteration": 439.69848,
+          "end_iteration": 500.0,
+          "start_validation_metric": 0.96602761,
+          "end_validation_metric": 0.96602805
+        }
+      ],
+      "start": {
+        "iteration": 0.0,
+        "validation_metric": 0.79668214
+      },
+      "end": {
+        "iteration": 500.0,
+        "validation_metric": 0.96602805
+      }
+    },
+    "Biomni": {
+      "color": "#009e73",
+      "vertices": [
+        {
+          "iteration": 0.0,
+          "validation_metric": 0.75299999
+        },
+        {
+          "iteration": 3.000006,
+          "validation_metric": 0.75299999
+        },
+        {
+          "iteration": 3.000006,
+          "validation_metric": 0.81066599
+        },
+        {
+          "iteration": 33.000004,
+          "validation_metric": 0.81066599
+        },
+        {
+          "iteration": 33.000004,
+          "validation_metric": 0.83007501
+        },
+        {
+          "iteration": 72.0,
+          "validation_metric": 0.83007501
+        },
+        {
+          "iteration": 72.0,
+          "validation_metric": 0.83158501
+        },
+        {
+          "iteration": 85.000018,
+          "validation_metric": 0.83158501
+        },
+        {
+          "iteration": 85.000018,
+          "validation_metric": 0.83965901
+        },
+        {
+          "iteration": 230.000033,
+          "validation_metric": 0.83965901
+        },
+        {
+          "iteration": 230.000033,
+          "validation_metric": 0.84423801
+        },
+        {
+          "iteration": 231.000009,
+          "validation_metric": 0.84423801
+        },
+        {
+          "iteration": 231.000009,
+          "validation_metric": 0.84442399
+        },
+        {
+          "iteration": 236.000006,
+          "validation_metric": 0.84442399
+        },
+        {
+          "iteration": 236.000006,
+          "validation_metric": 0.84583999
+        },
+        {
+          "iteration": 237.00002,
+          "validation_metric": 0.84583999
+        },
+        {
+          "iteration": 237.00002,
+          "validation_metric": 0.84615098
+        },
+        {
+          "iteration": 239.000011,
+          "validation_metric": 0.84615098
+        },
+        {
+          "iteration": 239.000011,
+          "validation_metric": 0.84712299
+        },
+        {
+          "iteration": 240.000026,
+          "validation_metric": 0.84712299
+        },
+        {
+          "iteration": 240.000026,
+          "validation_metric": 0.84989897
+        },
+        {
+          "iteration": 310.000016,
+          "validation_metric": 0.84989897
+        },
+        {
+          "iteration": 310.000016,
+          "validation_metric": 0.85208599
+        },
+        {
+          "iteration": 311.00003,
+          "validation_metric": 0.85208599
+        },
+        {
+          "iteration": 311.00003,
+          "validation_metric": 0.85571898
+        },
+        {
+          "iteration": 315.000012,
+          "validation_metric": 0.85571898
+        },
+        {
+          "iteration": 315.000012,
+          "validation_metric": 0.85811998
+        },
+        {
+          "iteration": 317.000004,
+          "validation_metric": 0.85811998
+        },
+        {
+          "iteration": 317.000004,
+          "validation_metric": 0.86006698
+        },
+        {
+          "iteration": 319.000032,
+          "validation_metric": 0.86006698
+        },
+        {
+          "iteration": 319.000032,
+          "validation_metric": 0.86676901
+        },
+        {
+          "iteration": 389.000023,
+          "validation_metric": 0.86676901
+        },
+        {
+          "iteration": 389.000023,
+          "validation_metric": 0.866857
+        },
+        {
+          "iteration": 413.999968,
+          "validation_metric": 0.866857
+        },
+        {
+          "iteration": 413.999968,
+          "validation_metric": 0.86777902
+        },
+        {
+          "iteration": 500.0,
+          "validation_metric": 0.86777902
+        }
+      ],
+      "plateaus": [
+        {
+          "start_iteration": 0.0,
+          "end_iteration": 3.000006,
+          "start_validation_metric": 0.75299999,
+          "end_validation_metric": 0.75299999
+        },
+        {
+          "start_iteration": 3.000006,
+          "end_iteration": 33.000004,
+          "start_validation_metric": 0.81066599,
+          "end_validation_metric": 0.81066599
+        },
+        {
+          "start_iteration": 33.000004,
+          "end_iteration": 72.0,
+          "start_validation_metric": 0.83007501,
+          "end_validation_metric": 0.83007501
+        },
+        {
+          "start_iteration": 72.0,
+          "end_iteration": 85.000018,
+          "start_validation_metric": 0.83158501,
+          "end_validation_metric": 0.83158501
+        },
+        {
+          "start_iteration": 85.000018,
+          "end_iteration": 230.000033,
+          "start_validation_metric": 0.83965901,
+          "end_validation_metric": 0.83965901
+        },
+        {
+          "start_iteration": 230.000033,
+          "end_iteration": 231.000009,
+          "start_validation_metric": 0.84423801,
+          "end_validation_metric": 0.84423801
+        },
+        {
+          "start_iteration": 231.000009,
+          "end_iteration": 236.000006,
+          "start_validation_metric": 0.84442399,
+          "end_validation_metric": 0.84442399
+        },
+        {
+          "start_iteration": 236.000006,
+          "end_iteration": 237.00002,
+          "start_validation_metric": 0.84583999,
+          "end_validation_metric": 0.84583999
+        },
+        {
+          "start_iteration": 237.00002,
+          "end_iteration": 239.000011,
+          "start_validation_metric": 0.84615098,
+          "end_validation_metric": 0.84615098
+        },
+        {
+          "start_iteration": 239.000011,
+          "end_iteration": 240.000026,
+          "start_validation_metric": 0.84712299,
+          "end_validation_metric": 0.84712299
+        },
+        {
+          "start_iteration": 240.000026,
+          "end_iteration": 310.000016,
+          "start_validation_metric": 0.84989897,
+          "end_validation_metric": 0.84989897
+        },
+        {
+          "start_iteration": 310.000016,
+          "end_iteration": 311.00003,
+          "start_validation_metric": 0.85208599,
+          "end_validation_metric": 0.85208599
+        },
+        {
+          "start_iteration": 311.00003,
+          "end_iteration": 315.000012,
+          "start_validation_metric": 0.85571898,
+          "end_validation_metric": 0.85571898
+        },
+        {
+          "start_iteration": 315.000012,
+          "end_iteration": 317.000004,
+          "start_validation_metric": 0.85811998,
+          "end_validation_metric": 0.85811998
+        },
+        {
+          "start_iteration": 317.000004,
+          "end_iteration": 319.000032,
+          "start_validation_metric": 0.86006698,
+          "end_validation_metric": 0.86006698
+        },
+        {
+          "start_iteration": 319.000032,
+          "end_iteration": 389.000023,
+          "start_validation_metric": 0.86676901,
+          "end_validation_metric": 0.86676901
+        },
+        {
+          "start_iteration": 389.000023,
+          "end_iteration": 413.999968,
+          "start_validation_metric": 0.866857,
+          "end_validation_metric": 0.866857
+        },
+        {
+          "start_iteration": 413.999968,
+          "end_iteration": 500.0,
+          "start_validation_metric": 0.86777902,
+          "end_validation_metric": 0.86777902
+        }
+      ],
+      "start": {
+        "iteration": 0.0,
+        "validation_metric": 0.75299999
+      },
+      "end": {
+        "iteration": 500.0,
+        "validation_metric": 0.86777902
+      }
+    }
+  },
+  "recorded_attempt_percentages": {
+    "Model edits": {
+      "Biomni-Tuso": 50.5,
+      "Biomni": 92.5
+    },
+    "CollecTRI": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 0.0
+    },
+    "DepMap": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 2.6
+    },
+    "GO Biological Process": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 0.3
+    },
+    "MSigDB Hallmark": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 2.0
+    },
+    "PROGENy": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 0.0
+    },
+    "Reactome": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 0.9
+    },
+    "STRING": {
+      "Biomni-Tuso": 100.0,
+      "Biomni": 55.8
+    },
+    "GenePT": {
+      "Biomni-Tuso": 19.5,
+      "Biomni": 69.4
+    },
+    "PrimeKG": {
+      "Biomni-Tuso": 44.5,
+      "Biomni": 0.0
+    },
+    "Protein language models": {
+      "Biomni-Tuso": 17.5,
+      "Biomni": 36.4
+    },
+    "Geneformer": {
+      "Biomni-Tuso": 16.0,
+      "Biomni": 0.0
+    },
+    "scGPT": {
+      "Biomni-Tuso": 16.0,
+      "Biomni": 0.0
+    },
+    "BioGRID": {
+      "Biomni-Tuso": 5.0,
+      "Biomni": 0.0
+    },
+    "BioGPT": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 2.3
+    },
+    "Cell morphology": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 0.9
+    },
+    "TF targets": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 0.6
+    },
+    "HPO": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 0.3
+    },
+    "MSigDB C6": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 0.3
+    },
+    "MSigDB C8": {
+      "Biomni-Tuso": 0.0,
+      "Biomni": 0.3
+    }
+  }
+}
